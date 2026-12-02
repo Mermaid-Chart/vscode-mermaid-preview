@@ -28,6 +28,9 @@ jobs:
       - name: Publish extension
         run: |
           npm install
+          npx vsce package --no-dependencies
           npx vsce publish -p $VSCE_TOKEN
+          npx --yes ovsx publish ./*.vsix -p $OVSX_TOKEN
         env:
           VSCE_TOKEN: ${{ secrets.VSCE_TOKEN }}
+          OVSX_TOKEN: ${{ secrets.OVSX_TOKEN }}
