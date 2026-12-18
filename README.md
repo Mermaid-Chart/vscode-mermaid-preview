@@ -141,6 +141,9 @@ This extension contributes the following settings:
 - `preview.mermaid.baseUrl`: Base URL used for extension usage analytics.
 
 ## Release Notes
+### 2.2.2 - 2026-12-18
+- Updated the Mermaid rendering library 
+
 ### 2.2.1 - 2026-10-26
 - Fixed a conflict so Mermaid Preview and Mermaid can be installed together and work without overlapping commands or UI.
 - Markdown `mermaid` diagrams render when both Mermaid Preview and Mermaid are installed.
